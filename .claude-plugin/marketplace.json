@@ -1,0 +1,11 @@
+{
+  "name": "prospectflow-mods",
+  "owner": { "name": "linvallewis-cell" },
+  "plugins": [
+    {
+      "name": "clay-and-cream",
+      "source": "./mods/clay-and-cream",
+      "description": "A warm cream-and-ink look with a clay-orange accent, in light and dark mode."
+    }
+  ]
+}
